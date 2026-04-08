@@ -1,0 +1,8 @@
+.env
+*.key
+*.secret
+*credentials*
+pass/
+*.pem
+*.p12
+*.jks
